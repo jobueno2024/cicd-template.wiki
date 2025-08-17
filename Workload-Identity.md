@@ -21,6 +21,7 @@ https://zenn.dev/cloud_ace/articles/7fe428ac4f25c8
 04e450681558542663fa1f2bc78c3e3a3730d4db
 
 ## STEP2 : Google Cloud Workload Identity 実装
+## STEP3 : GitHub Actions 実装
 
 1. Modify Terraform
 2. Add GitHub Actions Yamlファイル
